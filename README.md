@@ -1,4 +1,4 @@
-# TeamKinetic × Nottingham Trent University — intelligent brokerage prototype
+# TeamKinetic × Nottingham Trent University — Intelligent Brokerage Prototype
 
 Seven fictional records from the KTP candidate pack. **Standard-library Python only** for the executable engine; no accounts, credentials, paid tools or network calls. Jupyter is **optional**.
 
