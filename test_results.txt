@@ -1,0 +1,52 @@
+test_5_miles_excluded (test_matching.BrokerageTests.test_5_miles_excluded) ... ok
+test_baselines_show_limits (test_matching.BrokerageTests.test_baselines_show_limits) ... ok
+test_cafe_time_excluded (test_matching.BrokerageTests.test_cafe_time_excluded) ... ok
+test_case_a_confirmed_top (test_matching.BrokerageTests.test_case_a_confirmed_top) ... ok
+test_case_b_changes_only_mode (test_matching.BrokerageTests.test_case_b_changes_only_mode) ... ok
+test_case_b_confirmed_top (test_matching.BrokerageTests.test_case_b_confirmed_top) ... ok
+test_case_b_excludes_online (test_matching.BrokerageTests.test_case_b_excludes_online) ... ok
+test_exactly_seven_fictional_roles (test_matching.BrokerageTests.test_exactly_seven_fictional_roles) ... ok
+test_lexical_paraphrase_concept (test_matching.BrokerageTests.test_lexical_paraphrase_concept) ... ok
+test_missing_distance_not_promoted_to_confirmed (test_matching.BrokerageTests.test_missing_distance_not_promoted_to_confirmed) ... ok
+test_no_excluded_or_unconfirmed_in_recommendations (test_matching.BrokerageTests.test_no_excluded_or_unconfirmed_in_recommendations) ... ok
+test_no_more_than_three (test_matching.BrokerageTests.test_no_more_than_three) ... ok
+test_no_overlap_not_recommended (test_matching.BrokerageTests.test_no_overlap_not_recommended) ... ok
+test_not_verified_safeguarding_excluded (test_matching.BrokerageTests.test_not_verified_safeguarding_excluded) ... ok
+test_pending_queue_explains_required_check (test_matching.BrokerageTests.test_pending_queue_explains_required_check) ... ok
+test_preferences_are_editable (test_matching.BrokerageTests.test_preferences_are_editable) ... ok
+test_reduced_travel_limit_rejects_facilitator (test_matching.BrokerageTests.test_reduced_travel_limit_rejects_facilitator) ... ok
+test_relaxed_travel_allows_conversation (test_matching.BrokerageTests.test_relaxed_travel_allows_conversation) ... ok
+test_source_evidence_for_derived_concepts (test_matching.BrokerageTests.test_source_evidence_for_derived_concepts) ... ok
+test_source_record_invariant (test_matching.BrokerageTests.test_source_record_invariant) ... ok
+test_unknown_distance_stays_unconfirmed_at_all_limits (test_matching.BrokerageTests.test_unknown_distance_stays_unconfirmed_at_all_limits) ... ok
+test_unknown_safeguarding_unconfirmed (test_matching.BrokerageTests.test_unknown_safeguarding_unconfirmed) ... ok
+test_unknown_travel_limit_cannot_pass (test_matching.BrokerageTests.test_unknown_travel_limit_cannot_pass) ... ok
+test_verified_safeguarding_becomes_eligible (test_matching.BrokerageTests.test_verified_safeguarding_becomes_eligible) ... ok
+test_zero_mile_unknown_still_pending (test_matching.BrokerageTests.test_zero_mile_unknown_still_pending) ... ok
+test_baseline_changes_with_volunteer_text (test_matching.DerivedLogicTests.test_baseline_changes_with_volunteer_text) ... ok
+test_derived_tags_change_if_description_changes (test_matching.DerivedLogicTests.test_derived_tags_change_if_description_changes) ... ok
+test_excluded_roles_never_in_any_actionable_recommendation (test_matching.DerivedLogicTests.test_excluded_roles_never_in_any_actionable_recommendation) ... ok
+test_new_paraphrase_without_manual_labels (test_matching.DerivedLogicTests.test_new_paraphrase_without_manual_labels) ... ok
+test_unknown_wording_does_not_invent_a_tag (test_matching.DerivedLogicTests.test_unknown_wording_does_not_invent_a_tag) ... ok
+test_absent_interest_does_not_invent_a_preference (test_matching.LanguageCoverageTests.test_absent_interest_does_not_invent_a_preference) ... ok
+test_case_b_has_identical_non_mode_inputs (test_matching.LanguageCoverageTests.test_case_b_has_identical_non_mode_inputs) ... ok
+test_derived_evidence_matches_verbatim_for_all_listing_concepts (test_matching.LanguageCoverageTests.test_derived_evidence_matches_verbatim_for_all_listing_concepts) ... ok
+test_explicit_flag_overrides_interpreted_text (test_matching.LanguageCoverageTests.test_explicit_flag_overrides_interpreted_text) ... ok
+test_internet_tablet_lexicon_extension (test_matching.LanguageCoverageTests.test_internet_tablet_lexicon_extension) ... ok
+test_online_is_fine_is_mode_not_digital_preference (test_matching.LanguageCoverageTests.test_online_is_fine_is_mode_not_digital_preference) ... ok
+test_technology_synonym_coverage (test_matching.LanguageCoverageTests.test_technology_synonym_coverage) ... ok
+test_volunteer_interests_drive_matching_without_flags (test_matching.LanguageCoverageTests.test_volunteer_interests_drive_matching_without_flags) ... ok
+test_volunteer_only_one_to_one_changes_fit (test_matching.LanguageCoverageTests.test_volunteer_only_one_to_one_changes_fit) ... ok
+test_weekend_is_supported_for_custom_role_and_volunteer (test_matching.LanguageCoverageTests.test_weekend_is_supported_for_custom_role_and_volunteer) ... ok
+test_benefits_website_support (test_matching.VocabularyLimitsTests.test_benefits_website_support) ... ok
+test_computer_room_stock_not_digital (test_matching.VocabularyLimitsTests.test_computer_room_stock_not_digital) ... ok
+test_craft_club_tablet_not_digital (test_matching.VocabularyLimitsTests.test_craft_club_tablet_not_digital) ... ok
+test_email_mobile_support (test_matching.VocabularyLimitsTests.test_email_mobile_support) ... ok
+test_original_cases_unchanged (test_matching.VocabularyLimitsTests.test_original_cases_unchanged) ... ok
+test_video_call_support (test_matching.VocabularyLimitsTests.test_video_call_support) ... ok
+test_volunteer_phone_email_personal_interest (test_matching.VocabularyLimitsTests.test_volunteer_phone_email_personal_interest) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.016s
+
+OK

@@ -1,0 +1,54 @@
+
+=== Case A - online or in person ===
+Online: True | max distance: 3 miles | safeguarding: unknown
+Volunteer interests: I would like to help people one to one using my digital support skills.
+Interpreted preferences: {'digital-support': True, 'one-to-one': True} | Text evidence: {'digital-support': 'digital support', 'one-to-one': 'one to one'}
+
+CONFIRMED RECOMMENDATIONS (up to three; eligible + matching a stated preference)
+1. Digital access buddy | strong fit | 95 points
+   Why: digital support (source: "get online"); one-to-one help (source: "individually")
+2. Digital skills facilitator | weaker fit | 60 points
+   Why: digital support (source: "smartphone basics")
+   Trade-off: one-to-one help not established by listing; Group session, rather than one-to-one support
+
+POTENTIAL MATCHES — ELIGIBILITY NOT YET CONFIRMED
+- Form-filling volunteer | 95 points | Distance not recorded: coordinator must confirm it is within the travel limit.
+- Youth reading mentor | 35 points | Safeguarding clearance is unconfirmed: verify before referral.
+
+FULL AUDIT (including filtered and no-overlap records)
+- Digital access buddy: eligible / 95 points. digital support (source: "get online"); one-to-one help (source: "individually")
+- Community café host: excluded / 0 points. Availability mismatch: Tue daytime.
+- Youth reading mentor: needs-review / 35 points. Safeguarding clearance is unconfirmed: verify before referral.
+- Food parcel packer: eligible / 0 points. 
+- Conversation partner: excluded / 35 points. Distance 5 miles exceeds travel limit 3 miles.
+- Form-filling volunteer: needs-review / 95 points. Distance not recorded: coordinator must confirm it is within the travel limit.
+- Digital skills facilitator: eligible / 60 points. digital support (source: "smartphone basics")
+
+BASELINE: exact keyword (ignores constraints): [('Digital access buddy', 2), ('Digital skills facilitator', 2), ('Youth reading mentor', 1)]
+BASELINE: availability + distance only (unknown distance passes): ['Digital access buddy', 'Youth reading mentor', 'Food parcel packer', 'Form-filling volunteer', 'Digital skills facilitator']
+
+=== Case B - in person only ===
+Online: False | max distance: 3 miles | safeguarding: unknown
+Volunteer interests: I would like to help people one to one using my digital support skills.
+Interpreted preferences: {'digital-support': True, 'one-to-one': True} | Text evidence: {'digital-support': 'digital support', 'one-to-one': 'one to one'}
+
+CONFIRMED RECOMMENDATIONS (up to three; eligible + matching a stated preference)
+1. Digital skills facilitator | weaker fit | 60 points
+   Why: digital support (source: "smartphone basics")
+   Trade-off: one-to-one help not established by listing; Group session, rather than one-to-one support
+
+POTENTIAL MATCHES — ELIGIBILITY NOT YET CONFIRMED
+- Form-filling volunteer | 95 points | Distance not recorded: coordinator must confirm it is within the travel limit.
+- Youth reading mentor | 35 points | Safeguarding clearance is unconfirmed: verify before referral.
+
+FULL AUDIT (including filtered and no-overlap records)
+- Digital access buddy: excluded / 95 points. Online volunteering is not permitted.
+- Community café host: excluded / 0 points. Availability mismatch: Tue daytime.
+- Youth reading mentor: needs-review / 35 points. Safeguarding clearance is unconfirmed: verify before referral.
+- Food parcel packer: eligible / 0 points. 
+- Conversation partner: excluded / 35 points. Distance 5 miles exceeds travel limit 3 miles.
+- Form-filling volunteer: needs-review / 95 points. Distance not recorded: coordinator must confirm it is within the travel limit.
+- Digital skills facilitator: eligible / 60 points. digital support (source: "smartphone basics")
+
+BASELINE: exact keyword (ignores constraints): [('Digital access buddy', 2), ('Digital skills facilitator', 2), ('Youth reading mentor', 1)]
+BASELINE: availability + distance only (unknown distance passes): ['Youth reading mentor', 'Food parcel packer', 'Form-filling volunteer', 'Digital skills facilitator']
