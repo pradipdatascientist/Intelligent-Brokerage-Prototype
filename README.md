@@ -23,7 +23,7 @@ python -m unittest -v test_matching.py
 
 ## Included files
 
-- `matching_engine.py` — full, editable matching algorithm and CLI.
+- `matching_engine.py` — full, editable matching algorithm.
 - `test_matching.py` — 47 automated regression and boundary tests (including corrected missed phrasing, negative controls, interest interpretation and weekend availability).
 - `executable_matching_prototype.ipynb` — **saved with executed results**; optional Jupyter demonstration, shared engine, case comparison and tests.
 - `case_results.txt` and `test_results.txt` — captured execution evidence.
